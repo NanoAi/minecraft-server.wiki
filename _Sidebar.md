@@ -7,3 +7,5 @@
 * [Game Mechanics](https://github.com/NanoAi/minecraft-server/wiki/Game-Mechanics)
   - [Campfires & You](https://github.com/NanoAi/minecraft-server/wiki/Game-Mechanics#campfires--you)
   - [Darkness & Paranoia](https://github.com/NanoAi/minecraft-server/wiki/Game-Mechanics#darkness--paranoia)
+  - [Combat & Monsters](https://github.com/NanoAi/minecraft-server/wiki/Game-Mechanics#combat--monsters)
+  - [Deaths, Lives & Respawns](https://github.com/NanoAi/minecraft-server/wiki/Game-Mechanics#deaths-lives--respawns)
