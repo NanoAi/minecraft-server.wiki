@@ -2,7 +2,7 @@
 ## We have some custom recipes on the server, here they are!
 
 ### Life Up (+1 Life)
-![+1 Life Crafting Recepie](https://github.com/NanoAi/minecraft-server/blob/main/wiki-assets/recepies/lifeup.png?raw=true)
+![Life Up Crafting Recipe](https://github.com/NanoAi/minecraft-server/blob/main/wiki-assets/recipes/lifeup.png?raw=true)
 <details>
 <summary>(Text Version)</summary>
 
@@ -16,24 +16,39 @@
 </details>
 
 ***
+### Enchanted Golden Apple
+![Enchanted Golden Apple Recipe](https://github.com/NanoAi/minecraft-server/blob/main/wiki-assets/recipes/gapple.png?raw=true)
+<details>
+<summary>(Text Version)</summary>
+
+|  |  |  |  |  |
+|-|-|-|-|-|
+| Golden Apple | Golden Apple | Golden Apple |  |  |
+| Golden Apple | Player Head | Golden Apple | -> | Enchanted Golden Apple |
+| Golden Apple | Golden Apple | Golden Apple |  |  |
+|  |  |  |  |  |
+
+</details>
+Note: Players need to have XP before they are able to drop heads, attacking defenseless players will get you nowhere.
+
+***
 ### Teemo's Blowgun
-![Teemo's Blowgun](https://github.com/NanoAi/minecraft-server/blob/main/wiki-assets/recepies/teemobow.png?raw=true)
+![Teemo's Blowgun Recipe](https://github.com/NanoAi/minecraft-server/blob/main/wiki-assets/recipes/teemobow.png?raw=true)
 <details>
 <summary>(Text Version)</summary>
 
 |  |  |  |  |  |
 |-|-|-|-|-|
 | NONE | Feather | Bamboo |  |  |
-| NONE| Bamboo| NONE | -> | Teemo's Blowgun |
+| NONE | Bamboo | NONE | -> | Teemo's Blowgun |
 | Bamboo | NONE | NONE |  |  |
 |  |  |  |  |  |
 
 </details>
-Note: You may only fire this while holding `Poison Dart(s)` in your off-hand.
 
 ***
 ### Poison Dart
-![Poison Dart](https://github.com/NanoAi/minecraft-server/blob/main/wiki-assets/recepies/poisondart.png?raw=true)
+![Poison Dart Recipe](https://github.com/NanoAi/minecraft-server/blob/main/wiki-assets/recipes/poisondart.png?raw=true)
 <details>
 <summary>(Text Version)</summary>
 
