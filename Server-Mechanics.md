@@ -13,15 +13,7 @@ Recommended: Have a Silk Touch Axe and some Flint and Steel handy.
 ## Darkness & Paranoia
 When you're in the dark for a couple of seconds, your paranoia meter will start filling up.
 
-[[https://github.com/NanoAi/minecraft-server/blob/main/wiki-assets/mechanics/paranoia1.png|alt=Paranoia 1]]
-
-[[https://github.com/NanoAi/minecraft-server/blob/main/wiki-assets/mechanics/paranoia2.png|alt=Paranoia 2]]
-
-[[https://github.com/NanoAi/minecraft-server/blob/main/wiki-assets/mechanics/paranoia3.png|alt=Paranoia 3]]
-
-[[https://github.com/NanoAi/minecraft-server/blob/main/wiki-assets/mechanics/paranoia4.png|alt=Paranoia 4]]
-
-[[https://github.com/NanoAi/minecraft-server/blob/main/wiki-assets/mechanics/paranoia5.png|alt=Paranoia 5]]
+[[https://github.com/NanoAi/minecraft-server/blob/main/wiki-assets/mechanics/paranoia-levels.png|alt=Paranoia Levels 1 through 5]]
 
 At max level, Paranoia will inflict you with Blindness, prevent you from sprinting and slowly damage you.
 
