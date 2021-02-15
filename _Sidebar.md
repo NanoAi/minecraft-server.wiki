@@ -6,4 +6,4 @@
   - [Poison Dart](https://github.com/NanoAi/minecraft-server/wiki/Custom-Crafts#poison-dart)
 * [Game Mechanics](https://github.com/NanoAi/minecraft-server/wiki/Game-Mechanics)
   - [Campfires & You](https://github.com/NanoAi/minecraft-server/wiki/Game-Mechanics#campfires--you)
-  - [Darkness & Paranoia](https://github.com/NanoAi/minecraft-server/wiki/Server-Mechanics#darkness--paranoia)
+  - [Darkness & Paranoia](https://github.com/NanoAi/minecraft-server/wiki/Game-Mechanics#darkness--paranoia)
