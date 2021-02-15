@@ -29,6 +29,7 @@
 |  |  |  |  |  |
 
 </details>
+
 Note: Players need to have XP before they are able to drop heads, attacking defenseless players will get you nowhere.
 
 ***
@@ -45,6 +46,7 @@ Note: Players need to have XP before they are able to drop heads, attacking defe
 |  |  |  |  |  |
 
 </details>
+
 Note: You may only use `Teemo's Blowgun` while having `Poison Dart(s)` in your off-hand.
 
 ***
